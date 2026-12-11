@@ -2,287 +2,253 @@
 <!DOCTYPE html>
 <html lang="he" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Teva Brasil — Brazilian handmade jewelry inspired by nature.">
-  <title>TEVA BRASIL | Brazilian Nature Jewelry</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --sand: #f5f0e7;
-      --cream: #fbf9f5;
-      --gold: #b49a68;
-      --olive: #656b50;
-      --dark: #37372f;
-      --muted: #817d72;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: var(--cream);
-      color: var(--dark);
-      font-family: 'Assistant', sans-serif;
-    }
-
-    header {
-      background: var(--sand);
-      padding: 22px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #e8dfd0;
-    }
-
-    .logo {
-      font-family: 'Playfair Display', serif;
-      font-size: 27px;
-      letter-spacing: 4px;
-      color: var(--dark);
-      direction: ltr;
-    }
-
-    .tagline {
-      font-size: 13px;
-      letter-spacing: 2px;
-      color: var(--olive);
-      direction: ltr;
-    }
-
-    .hero {
-      min-height: 490px;
-      padding: 90px 20px;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      background:
-        radial-gradient(ellipse at 50% 35%, #e8ddc9 0%, transparent 65%),
-        linear-gradient(135deg, #f5f0e7, #e9e0d1);
-    }
-
-    .eyebrow {
-      color: var(--olive);
-      letter-spacing: 4px;
-      font-size: 13px;
-      direction: ltr;
-    }
-
-    h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(42px, 7vw, 76px);
-      font-weight: 400;
-      letter-spacing: 3px;
-      margin: 22px 0 12px;
-      direction: ltr;
-    }
-
-    .hero p {
-      max-width: 570px;
-      font-size: 19px;
-      line-height: 1.8;
-      color: #625e53;
-    }
-
-    .gold-line {
-      width: 65px;
-      height: 1px;
-      background: var(--gold);
-      margin: 25px auto;
-    }
-
-    .section {
-      padding: 75px 7%;
-      text-align: center;
-    }
-
-    .section h2 {
-      font-family: 'Playfair Display', serif;
-      font-weight: 400;
-      font-size: 38px;
-      margin: 0 0 12px;
-      direction: ltr;
-    }
-
-    .section-intro {
-      color: var(--muted);
-      font-size: 17px;
-      margin-bottom: 42px;
-    }
-
-    .products {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 28px;
-      max-width: 1100px;
-      margin: auto;
-    }
-
-    .product {
-      background: white;
-      padding-bottom: 24px;
-      border: 1px solid #eee8dd;
-    }
-
-    .product-image {
-      height: 290px;
-      background: linear-gradient(145deg, #e8dfd0, #f5f0e7);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #89816f;
-      font-size: 15px;
-    }
-
-    .product h3 {
-      font-family: 'Playfair Display', serif;
-      font-weight: 400;
-      font-size: 23px;
-      margin: 20px 10px 5px;
-      direction: ltr;
-    }
-
-    .product p {
-      color: var(--muted);
-      margin: 0 12px;
-    }
-
-    .about {
-      background: var(--sand);
-      padding: 75px 20px;
-      text-align: center;
-    }
-
-    .about-content {
-      max-width: 700px;
-      margin: auto;
-      line-height: 1.9;
-      font-size: 18px;
-      color: #625e53;
-    }
-
-    .contact {
-      padding: 75px 20px;
-      text-align: center;
-    }
-
-    .whatsapp {
-      display: inline-block;
-      background: var(--olive);
-      color: white;
-      text-decoration: none;
-      padding: 15px 34px;
-      margin-top: 20px;
-      font-size: 17px;
-      letter-spacing: 1px;
-      transition: background .2s;
-    }
-
-    .whatsapp:hover { background: #4d533d; }
-
-    footer {
-      background: #37372f;
-      color: #e9e0d1;
-      text-align: center;
-      padding: 28px 15px;
-      font-size: 13px;
-      letter-spacing: 1px;
-      direction: ltr;
-    }
-
-    @media (max-width: 600px) {
-      header { flex-direction: column; gap: 8px; }
-      .hero { min-height: 400px; padding: 65px 20px; }
-      .section { padding: 55px 6%; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Teva Brasil — Brazilian handmade nature jewelry.">
+<title>TEVA BRASIL | Brazilian Nature Jewelry</title>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --sand:#f5f0e7;
+  --cream:#fbf9f5;
+  --gold:#b49a68;
+  --olive:#656b50;
+  --dark:#37372f;
+  --muted:#817d72;
+}
+* {box-sizing:border-box;}
+body {
+  margin:0;
+  background:var(--cream);
+  color:var(--dark);
+  font-family:'Assistant',sans-serif;
+}
+header {
+  background:var(--sand);
+  padding:25px 7%;
+  text-align:center;
+  border-bottom:1px solid #e8dfd0;
+}
+.logo {
+  font-family:'Playfair Display',serif;
+  font-size:30px;
+  letter-spacing:5px;
+  direction:ltr;
+}
+.tagline {
+  color:var(--olive);
+  font-size:12px;
+  letter-spacing:3px;
+  direction:ltr;
+  margin-top:7px;
+}
+.hero {
+  min-height:430px;
+  padding:85px 20px;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background:radial-gradient(ellipse at 50% 35%,#e8ddc9 0%,transparent 65%),linear-gradient(135deg,#f5f0e7,#e9e0d1);
+}
+.eyebrow {
+  color:var(--olive);
+  letter-spacing:4px;
+  font-size:13px;
+  direction:ltr;
+}
+h1,h2,h3 {
+  font-family:'Playfair Display',serif;
+  font-weight:400;
+}
+h1 {
+  font-size:clamp(42px,7vw,72px);
+  letter-spacing:2px;
+  margin:22px 0 12px;
+  direction:ltr;
+}
+.hero p {
+  max-width:570px;
+  font-size:19px;
+  line-height:1.9;
+  color:#625e53;
+}
+.gold-line {
+  width:65px;
+  height:1px;
+  background:var(--gold);
+  margin:25px auto;
+}
+.section {
+  padding:75px 7%;
+  text-align:center;
+}
+.section h2,.about h2,.contact h2 {
+  font-size:38px;
+  margin:0 0 12px;
+  direction:ltr;
+}
+.section-intro {
+  color:var(--muted);
+  font-size:17px;
+  margin-bottom:42px;
+}
+.products {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:28px;
+  max-width:1100px;
+  margin:auto;
+}
+.product {
+  background:white;
+  padding-bottom:24px;
+  border:1px solid #eee8dd;
+}
+.product-image {
+  width:100%;
+  height:310px;
+  object-fit:contain;
+  display:block;
+  background:#f5f0e7;
+  padding:12px;
+}
+.product h3 {
+  font-size:23px;
+  margin:20px 10px 5px;
+  direction:ltr;
+}
+.product p {
+  color:var(--muted);
+  margin:0 12px;
+  font-size:16px;
+}
+.about {
+  background:var(--sand);
+  padding:75px 20px;
+  text-align:center;
+}
+.about-content {
+  max-width:700px;
+  margin:auto;
+  line-height:1.9;
+  font-size:18px;
+  color:#625e53;
+}
+.contact {
+  padding:75px 20px;
+  text-align:center;
+}
+.whatsapp {
+  display:inline-block;
+  background:var(--olive);
+  color:white;
+  text-decoration:none;
+  padding:15px 34px;
+  margin-top:20px;
+  font-size:17px;
+  letter-spacing:1px;
+}
+.whatsapp:hover {background:#4d533d;}
+footer {
+  background:#37372f;
+  color:#e9e0d1;
+  text-align:center;
+  padding:28px 15px;
+  font-size:13px;
+  letter-spacing:1px;
+  direction:ltr;
+}
+@media(max-width:600px) {
+  .hero {min-height:370px;padding:60px 20px;}
+  .section {padding:55px 6%;}
+  .product-image {height:280px;}
+}
+</style>
 </head>
-
 <body>
 
-  <header>
-    <div class="logo">TEVA BRASIL</div>
-    <div class="tagline">BRAZILIAN NATURE JEWELRY</div>
-  </header>
+<header>
+  <div class="logo">TEVA BRASIL</div>
+  <div class="tagline">BRAZILIAN NATURE JEWELRY</div>
+</header>
 
-  <main>
-    <section class="hero">
-      <div class="eyebrow">NATURE · ART · SOUL</div>
-      <h1>Jewelry from Nature</h1>
-      <div class="gold-line"></div>
-      <p>
-        תכשיטים בעבודת יד בהשראת הטבע הברזילאי.
-        שילוב של זהב הדשא, אבני חן טבעיות
-        והיופי הייחודי של ברזיל.
-      </p>
-    </section>
+<main>
+<section class="hero">
+  <div class="eyebrow">NATURE · ART · SOUL</div>
+  <h1>Jewelry from Nature</h1>
+  <div class="gold-line"></div>
+  <p>
+    תכשיטים בעבודת יד בהשראת הטבע הברזילאי.
+    שילוב של זהב הדשא, אבני חן טבעיות
+    והיופי הייחודי של ברזיל.
+  </p>
+</section>
 
-    <section class="section">
-      <h2>Our Collection</h2>
-      <div class="gold-line"></div>
-      <p class="section-intro">
-        Discover the beauty of Brazilian craftsmanship
-      </p>
+<section class="section">
+  <h2>Our Collection</h2>
+  <div class="gold-line"></div>
+  <p class="section-intro">Discover the beauty of Brazilian craftsmanship</p>
 
-      <div class="products">
-        <article class="product">
-          <div class="product-image">Product photograph coming soon</div>
-          <h3>Capim Dourado</h3>
-          <p>Handcrafted golden grass jewelry</p>
-        </article>
+  <div class="products">
 
-        <article class="product">
-          <div class="product-image">Product photograph coming soon</div>
-          <h3>Brazilian Gemstones</h3>
-          <p>Natural stones from Brazil</p>
-        </article>
+    <article class="product">
+      <img class="product-image"
+      src="01-brincos-ametista-bruta-prata.jpg"
+      alt="Brincos de ametista natural">
+      <h3>Raw Amethyst</h3>
+      <p>Brincos com ametista natural brasileira</p>
+    </article>
 
-        <article class="product">
-          <div class="product-image">Product photograph coming soon</div>
-          <h3>Unique Creations</h3>
-          <p>Jewelry inspired by nature</p>
-        </article>
-      </div>
-    </section>
+    <article class="product">
+      <img class="product-image"
+      src="02-brincos-pirita-bruta-elos-dourados.jpg"
+      alt="Brincos de pirita natural">
+      <h3>Natural Pyrite</h3>
+      <p>Brincos de pirita com detalhes dourados</p>
+    </article>
 
-    <section class="about">
-      <h2>Inspired by Brazil</h2>
-      <div class="gold-line"></div>
-      <div class="about-content">
-        <p>
-          כל תכשיט מספר סיפור של טבע, מסורת ויצירה.
-          קולקציה מיוחדת בהשראת הנופים, הצבעים
-          והאומנות של ברזיל.
-        </p>
-        <p>
-          Each piece celebrates the natural beauty
-          and handcrafted traditions of Brazil.
-        </p>
-      </div>
-    </section>
+    <article class="product">
+      <img class="product-image"
+      src="03-brincos-gota-fio-dourado-tramado.jpg"
+      alt="Brincos de gota em fio dourado">
+      <h3>Golden Drop</h3>
+      <p>Design artesanal em fio dourado tramado</p>
+    </article>
 
-    <section class="contact">
-      <h2>Find Your Piece</h2>
-      <div class="gold-line"></div>
-      <p>Interested in a piece? Contact us directly.</p>
-      <a class="whatsapp"
-         href="https://wa.me/972533303554"
-         target="_blank"
-         rel="noopener">
-        ORDER VIA WHATSAPP
-      </a>
-    </section>
-  </main>
+  </div>
+</section>
 
-  <footer>
-    TEVA BRASIL · BRAZILIAN NATURE JEWELRY
-  </footer>
+<section class="about">
+  <h2>Inspired by Brazil</h2>
+  <div class="gold-line"></div>
+  <div class="about-content">
+    <p>
+      כל תכשיט מספר סיפור של טבע, מסורת ויצירה.
+      קולקציה מיוחדת בהשראת הנופים, הצבעים
+      והאומנות של ברזיל.
+    </p>
+    <p>
+      Each piece celebrates the natural beauty
+      and handcrafted traditions of Brazil.
+    </p>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Find Your Piece</h2>
+  <div class="gold-line"></div>
+  <p>Interested in a piece? Contact us directly.</p>
+  <a class="whatsapp"
+  href="https://wa.me/972533303554"
+  target="_blank" rel="noopener">
+  ORDER VIA WHATSAPP
+  </a>
+</section>
+</main>
+
+<footer>TEVA BRASIL · BRAZILIAN NATURE JEWELRY</footer>
 
 </body>
 </html>
