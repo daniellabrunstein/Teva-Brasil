@@ -4,16 +4,17 @@
       "title": "Raw Amethyst",
       "description_en": "Natural Brazilian amethyst earrings.",
       "description_he": "עגילים עם אבן אמטיסט טבעית מברזיל.",
-      "image": "/Teva-Brasil/images/brinco-ametista-correto.jpeg",
+      "image": "01-brincos-ametista-bruta-prata.jpg",
       "alt": "Brincos de ametista natural",
-      "image_rotation": 180
+      "image_rotation": 270
     },
     {
       "title": "Natural Pyrite",
       "description_en": "Brazilian pyrite earrings handcrafted with Capim Dourado (Brazilian Golden Grass).",
       "description_he": "עגילי פיריט ברזילאית בעבודת יד בשילוב צמח הזהב",
       "image": "02-brincos-pirita-bruta-elos-dourados.jpg",
-      "alt": "Brincos de pirita natural"
+      "alt": "Brincos de pirita natural",
+      "image_rotation": 270
     },
     {
       "title": "Golden Drop",
