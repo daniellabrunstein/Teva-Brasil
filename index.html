@@ -113,20 +113,21 @@ h1 {
   border:1px solid var(--gold);
   box-shadow:0 5px 18px rgba(23,23,19,.045);
 }
-.product-image {
+.product-image-frame {
   width:100%;
   height:310px;
-  object-fit:contain;
-  display:block;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
   background:var(--sand);
-  padding:12px;
 }
 .product-image {
-  width:100%;
+  width:310px;
   height:310px;
+  max-width:100%;
   object-fit:contain;
   display:block;
-  background:var(--sand);
   padding:12px;
   cursor:zoom-in;
 }
@@ -169,21 +170,7 @@ h1 {
   line-height:1;
   cursor:pointer;
 }
-.raw-amethyst-frame {
-  height:310px;
-  width:100%;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  overflow:hidden;
-  background:var(--sand);
-}
-.raw-amethyst-image {
-  width:310px;
-  height:auto;
-  max-width:none;
-  transform:rotate(-90deg);
-}
+
 .product h3 {
   font-size:23px;
   margin:20px 10px 5px;
@@ -243,9 +230,8 @@ footer {
     gap:12px;
   }
   .product {padding-bottom:16px;}
-  .product-image {height:190px;padding:7px;}
-  .raw-amethyst-frame {height:190px;}
-  .raw-amethyst-image {width:190px;height:auto;}
+  .product-image-frame {height:190px;}
+  .product-image {width:190px;height:190px;padding:7px;}
   .product h3 {font-size:18px;margin:14px 6px 5px;}
   .product p {font-size:14px;margin:0 7px 6px;}
 }
@@ -528,12 +514,10 @@ footer {
     })
     .then(function (catalog) {
       grid.innerHTML = (catalog.products || []).map(function (product) {
-        const isRawAmethyst = product.image === '01-brincos-ametista-bruta-prata.jpg';
         const rotation = Number(product.image_rotation) || 0;
-        const finalRotation = isRawAmethyst ? rotation - 90 : rotation;
-        const image = '<img class="product-image' + (isRawAmethyst ? ' raw-amethyst-image' : '') + '" style="transform:rotate(' + finalRotation + 'deg)" src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.alt || product.title) + '">';
+        const image = '<div class="product-image-frame"><img class="product-image" style="transform:rotate(' + rotation + 'deg)" src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.alt || product.title) + '"></div>';
         return '<article class="product">' +
-          (isRawAmethyst ? '<div class="raw-amethyst-frame">' + image + '</div>' : image) +
+          image +
           '<h3>' + escapeHtml(product.title) + '</h3>' +
           (product.description_en ? '<p>' + escapeHtml(product.description_en) + '</p>' : '') +
           (product.description_he ? '<p dir="rtl">' + escapeHtml(product.description_he) + '</p>' : '') +
