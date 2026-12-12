@@ -23,4 +23,5 @@ collections:
               - { label: "English description", name: "description_en", widget: "text" }
               - { label: "Hebrew description", name: "description_he", widget: "text" }
               - { label: "Product photo", name: "image", widget: "image" }
+              - { label: "Rotate photo", name: "image_rotation", widget: "rotation", default: 0, required: false }
               - { label: "Image description", name: "alt", widget: "string", required: false }
