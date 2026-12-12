@@ -169,6 +169,21 @@ h1 {
   line-height:1;
   cursor:pointer;
 }
+.raw-amethyst-frame {
+  height:310px;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  background:var(--sand);
+}
+.raw-amethyst-image {
+  width:310px;
+  height:auto;
+  max-width:none;
+  transform:rotate(-90deg);
+}
 .product h3 {
   font-size:23px;
   margin:20px 10px 5px;
@@ -229,6 +244,8 @@ footer {
   }
   .product {padding-bottom:16px;}
   .product-image {height:190px;padding:7px;}
+  .raw-amethyst-frame {height:190px;}
+  .raw-amethyst-image {width:190px;height:auto;}
   .product h3 {font-size:18px;margin:14px 6px 5px;}
   .product p {font-size:14px;margin:0 7px 6px;}
 }
@@ -261,9 +278,11 @@ footer {
   <div class="products">
 
     <article class="product">
-      <img class="product-image"
-      src="01-brincos-ametista-bruta-prata.jpg"
-      alt="Brincos de ametista natural">
+      <div class="raw-amethyst-frame">
+        <img class="product-image raw-amethyst-image"
+        src="01-brincos-ametista-bruta-prata.jpg"
+        alt="Brincos de ametista natural">
+      </div>
       <h3>Raw Amethyst</h3>
       <p>Natural Brazilian amethyst earrings. עגילים עם אבן אמטיסט טבעית מברזיל.</p>
     </article>
