@@ -15,21 +15,37 @@
   <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
   <script>
     var RotationControl = createClass({
-      rotate: function (amount) {
-        var current = Number(this.props.value) || 0;
-        this.props.onChange((current + amount + 360) % 360);
+      rotateBy: function (amount, event) {
+        if (event) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+        var current = parseInt(this.props.value, 10);
+        if (isNaN(current)) current = 0;
+        var next = ((current + amount) % 360 + 360) % 360;
+        this.props.onChange(next);
       },
       render: function () {
-        var current = Number(this.props.value) || 0;
+        var current = parseInt(this.props.value, 10);
+        if (isNaN(current)) current = 0;
+        var self = this;
         return h('div', { className: 'rotation-control' },
-          h('button', { type: 'button', onClick: this.rotate.bind(this, -90), 'aria-label': 'Rotate left' }, '↶'),
-          h('button', { type: 'button', onClick: this.rotate.bind(this, 90), 'aria-label': 'Rotate right' }, '↷'),
+          h('button', {
+            type: 'button',
+            onClick: function (event) { self.rotateBy(-90, event); },
+            'aria-label': 'Rotate left'
+          }, '↶'),
+          h('button', {
+            type: 'button',
+            onClick: function (event) { self.rotateBy(90, event); },
+            'aria-label': 'Rotate right'
+          }, '↷'),
           h('span', {}, current + '°'),
           h('small', {}, 'Each click rotates 90°. Save the product to keep the change.')
         );
       }
     });
     CMS.registerWidget('rotation', RotationControl);
-  </script>
+  </script>t>
 </body>
 </html>
