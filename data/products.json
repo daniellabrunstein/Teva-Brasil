@@ -28,7 +28,8 @@
       "description_en": "Handcrafted multi-stone necklace with Brazilian Golden Grass (Capim Dourado).",
       "description_he": "שרשרת אבנים מגוונות בעבודת יד בשילוב צמח הזהב הברזילאי.",
       "image": "04-colar-multipedras-elos-ondulados-dourados.jpg",
-      "alt": "Multi-stone necklace"
+      "alt": "Multi-stone necklace",
+      "image_rotation": 270
     },
     {
       "title": "Turquoise Glow",
