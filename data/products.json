@@ -6,7 +6,9 @@
       "description_he": "עגילים עם אבן אמטיסט טבעית מברזיל.",
       "image": "/Teva-Brasil/images/brinco-ametista-correto.jpeg",
       "alt": "Brincos de ametista natural",
-      "image_rotation": 270
+      "image_rotation": 270,
+      "sold_out": true,
+      "price": 120
     },
     {
       "title": "Natural Pyrite",
