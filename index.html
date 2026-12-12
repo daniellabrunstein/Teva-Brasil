@@ -26,23 +26,25 @@ body {
 }
 header {
   background:var(--sand);
-  padding:18px 7%;
+  padding:34px 7% 30px;
   text-align:center;
-  border-bottom:2px solid var(--gold);
+  border-bottom:4px solid var(--gold);
+  box-shadow:0 4px 18px rgba(23,23,19,.08);
 }
 .logo-image {
   display:block;
-  width:min(210px,55vw);
-  max-height:115px;
+  width:min(360px,78vw);
+  max-height:190px;
   object-fit:contain;
   margin:0 auto;
 }
 .tagline {
-  color:var(--olive);
-  font-size:12px;
-  letter-spacing:3px;
+  color:var(--green);
+  font-size:14px;
+  font-weight:600;
+  letter-spacing:4px;
   direction:ltr;
-  margin-top:7px;
+  margin-top:14px;
 }
 .hero {
   min-height:430px;
@@ -52,7 +54,7 @@ header {
   flex-direction:column;
   justify-content:center;
   align-items:center;
-  background:radial-gradient(ellipse at 50% 35%,#d8cfb7 0%,transparent 65%),linear-gradient(135deg,#f8f5ed,#e5dcc8);
+  background:radial-gradient(ellipse at 50% 35%,#d8cfb7 0%,transparent 65%),linear-gradient(135deg,#f8f5ed 0%,#e9dfc9 58%,#dfe5d8 100%);
 }
 .eyebrow {
   color:var(--green);
@@ -106,7 +108,8 @@ h1 {
 .product {
   background:#fffefa;
   padding-bottom:24px;
-  border:1px solid #d9cfb9;
+  border:1px solid var(--gold);
+  box-shadow:0 5px 18px rgba(23,23,19,.045);
 }
 .product-image {
   width:100%;
@@ -127,8 +130,9 @@ h1 {
   font-size:16px;
 }
 .about {
-  background:var(--sand);
-  padding:75px 20px;
+  background:var(--green);
+  color:var(--cream);
+  padding:85px 20px;
   text-align:center;
 }
 .about-content {
@@ -136,8 +140,9 @@ h1 {
   margin:auto;
   line-height:1.9;
   font-size:18px;
-  color:#625e53;
+  color:var(--sand);
 }
+.about .gold-line {background:var(--gold);}
 .contact {
   padding:75px 20px;
   text-align:center;
@@ -163,6 +168,9 @@ footer {
   direction:ltr;
 }
 @media(max-width:600px) {
+  header {padding:26px 5% 24px;}
+  .logo-image {width:min(300px,80vw);max-height:155px;}
+  .tagline {font-size:11px;letter-spacing:3px;margin-top:11px;}
   .hero {min-height:370px;padding:60px 20px;}
   .section {padding:55px 4%;}
   .products {gap:12px;}
