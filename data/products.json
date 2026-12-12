@@ -4,8 +4,9 @@
       "title": "Raw Amethyst",
       "description_en": "Natural Brazilian amethyst earrings.",
       "description_he": "עגילים עם אבן אמטיסט טבעית מברזיל.",
-      "image": "01-brincos-ametista-bruta-prata.jpg",
-      "alt": "Brincos de ametista natural"
+      "image": "/Teva-Brasil/images/brinco-ametista-correto.jpeg",
+      "alt": "Brincos de ametista natural",
+      "image_rotation": 180
     },
     {
       "title": "Natural Pyrite",
