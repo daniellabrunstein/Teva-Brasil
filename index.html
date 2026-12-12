@@ -27,7 +27,7 @@ body {
 header {
   width:100%;
   background:var(--sand);
-  padding:30px 3% 26px;
+  padding:0;
   text-align:center;
   border-top:7px solid var(--green);
   border-bottom:5px solid var(--gold);
@@ -35,8 +35,9 @@ header {
 }
 .logo-image {
   display:block;
-  width:min(520px,90vw);
-  max-height:245px;
+  width:100%;
+  max-height:none;
+  height:auto;
   object-fit:contain;
   margin:0 auto;
 }
@@ -46,7 +47,8 @@ header {
   font-weight:600;
   letter-spacing:4px;
   direction:ltr;
-  margin-top:14px;
+  margin:0;
+  padding:12px 10px;
 }
 .hero {
   min-height:430px;
@@ -245,9 +247,9 @@ footer {
   direction:ltr;
 }
 @media(max-width:600px) {
-  header {padding:24px 3% 22px;border-top-width:5px;}
-  .logo-image {width:92vw;max-height:190px;}
-  .tagline {font-size:11px;letter-spacing:3px;margin-top:11px;}
+  header {padding:0;border-top-width:5px;}
+  .logo-image {width:100%;max-height:none;}
+  .tagline {font-size:11px;letter-spacing:3px;padding:10px 8px;margin:0;}
   .hero {min-height:370px;padding:60px 20px;}
   .section {padding:55px 4%;}
   .products {
