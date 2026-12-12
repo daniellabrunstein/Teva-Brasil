@@ -4,8 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Teva Brasil · Content Manager</title>
+  <style>
+    .rotation-control { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+    .rotation-control button { border:1px solid #b89a45; background:#344a35; color:#fff; border-radius:4px; padding:9px 15px; font-size:18px; cursor:pointer; }
+    .rotation-control button:hover { background:#46583b; }
+    .rotation-control span { color:#344a35; font-weight:600; min-width:48px; }
+  </style>
 </head>
 <body>
   <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    var RotationControl = createClass({
+      rotate: function (amount) {
+        var current = Number(this.props.value) || 0;
+        this.props.onChange((current + amount + 360) % 360);
+      },
+      render: function () {
+        var current = Number(this.props.value) || 0;
+        return h('div', { className: 'rotation-control' },
+          h('button', { type: 'button', onClick: this.rotate.bind(this, -90), 'aria-label': 'Rotate left' }, '↶'),
+          h('button', { type: 'button', onClick: this.rotate.bind(this, 90), 'aria-label': 'Rotate right' }, '↷'),
+          h('span', {}, current + '°'),
+          h('small', {}, 'Each click rotates 90°. Save the product to keep the change.')
+        );
+      }
+    });
+    CMS.registerWidget('rotation', RotationControl);
+  </script>
 </body>
 </html>
