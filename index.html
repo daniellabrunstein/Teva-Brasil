@@ -275,14 +275,7 @@ footer {
   <div class="gold-line"></div>
   <p class="section-intro">Discover the beauty of Brazilian craftsmanship</p>
 
-  <div class="products">
-
-    <article class="product">
-      <div class="raw-amethyst-frame">
-        <img class="product-image raw-amethyst-image"
-        src="01-brincos-ametista-bruta-prata.jpg"
-        alt="Brincos de ametista natural">
-      </div>
+  <div class="products" id="products-grid" aria-live="polite"></div>
       <h3>Raw Amethyst</h3>
       <p>Natural Brazilian amethyst earrings. עגילים עם אבן אמטיסט טבעית מברזיל.</p>
     </article>
@@ -520,6 +513,37 @@ footer {
   <button class="image-lightbox-close" type="button" aria-label="Close enlarged image">&times;</button>
   <img src="" alt="">
 </div>
+<script>
+(function () {
+  const grid = document.getElementById('products-grid');
+  function escapeHtml(value) {
+    return String(value || '').replace(/[&<>"']/g, function (char) {
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char];
+    });
+  }
+  fetch('data/products.json')
+    .then(function (response) {
+      if (!response.ok) throw new Error('Could not load product catalog');
+      return response.json();
+    })
+    .then(function (catalog) {
+      grid.innerHTML = (catalog.products || []).map(function (product) {
+        const isRawAmethyst = product.image === '01-brincos-ametista-bruta-prata.jpg';
+        const image = '<img class="product-image' + (isRawAmethyst ? ' raw-amethyst-image' : '') + '" src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.alt || product.title) + '">';
+        return '<article class="product">' +
+          (isRawAmethyst ? '<div class="raw-amethyst-frame">' + image + '</div>' : image) +
+          '<h3>' + escapeHtml(product.title) + '</h3>' +
+          (product.description_en ? '<p>' + escapeHtml(product.description_en) + '</p>' : '') +
+          (product.description_he ? '<p dir="rtl">' + escapeHtml(product.description_he) + '</p>' : '') +
+          '</article>';
+      }).join('');
+    })
+    .catch(function (error) {
+      grid.innerHTML = '<p>Unable to load the collection right now. Please refresh the page.</p>';
+      console.error(error);
+    });
+})();
+</script>
 <script>
 (function () {
   const lightbox = document.getElementById('image-lightbox');
