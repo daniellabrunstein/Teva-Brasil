@@ -1,0 +1,207 @@
+{
+  "products": [
+    {
+      "title": "Raw Amethyst",
+      "description_en": "Natural Brazilian amethyst earrings.",
+      "description_he": "עגילים עם אבן אמטיסט טבעית מברזיל.",
+      "image": "01-brincos-ametista-bruta-prata.jpg",
+      "alt": "Brincos de ametista natural"
+    },
+    {
+      "title": "Natural Pyrite",
+      "description_en": "Brazilian pyrite earrings handcrafted with Capim Dourado (Brazilian Golden Grass).",
+      "description_he": "עגילי פיריט ברזילאית בעבודת יד בשילוב צמח הזהב",
+      "image": "02-brincos-pirita-bruta-elos-dourados.jpg",
+      "alt": "Brincos de pirita natural"
+    },
+    {
+      "title": "Golden Drop",
+      "description_en": "Handcrafted design featuring authentic Brazilian Golden Grass (Capim Dourado)",
+      "description_he": "עיצוב בעבודת יד המשלב צמח הזהב הברזילאי",
+      "image": "03-brincos-gota-fio-dourado-tramado.jpg",
+      "alt": "Brincos de gota em fio dourado"
+    },
+    {
+      "title": "Golden Waves",
+      "description_en": "Handcrafted multi-stone necklace with Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "שרשרת אבנים מגוונות בעבודת יד בשילוב צמח הזהב הברזילאי.",
+      "image": "04-colar-multipedras-elos-ondulados-dourados.jpg",
+      "alt": "Multi-stone necklace"
+    },
+    {
+      "title": "Turquoise Glow",
+      "description_en": "Turquoise earrings handcrafted with Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילי טורקיז בעבודת יד בשילוב צמח הזהב הברזילאי.",
+      "image": "05-brincos-turquesa-fio-dourado.jpg",
+      "alt": "Turquoise earrings"
+    },
+    {
+      "title": "Golden Infinity",
+      "description_en": "Handwoven green and gold earrings featuring Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילים קלועים בגווני ירוק וזהב בשילוב צמח הזהב הברזילאי.",
+      "image": "06-brincos-trancados-verde-ouro-infinito.jpg",
+      "alt": "Green and gold earrings"
+    },
+    {
+      "title": "Green Jade",
+      "description_en": "Green jade bracelet with golden cord and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "צמיד ירקן ירוק עם חוט זהוב וצמח הזהב הברזילאי.",
+      "image": "07-pulseira-jade-verde-cordao-dourado.jpg",
+      "alt": "Green jade bracelet"
+    },
+    {
+      "title": "Blue Agate",
+      "description_en": "Blue necklace with a natural agate pendant.",
+      "description_he": "שרשרת כחולה עם תליון אגת טבעית.",
+      "image": "08-colar-lenco-azul-pingente-agata.jpg",
+      "alt": "Blue necklace with agate pendant"
+    },
+    {
+      "title": "Blue Stone Elegance",
+      "description_en": "Golden braided necklace with blue stones and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "שרשרת קלועה בגווני זהב עם אבנים כחולות וצמח הזהב הברזילאי.",
+      "image": "09-colar-trancado-dourado-pedras-azuis.jpg",
+      "alt": "Golden braided necklace with blue stones"
+    },
+    {
+      "title": "Rose Quartz",
+      "description_en": "Pink quartz earrings with golden details and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילי קוורץ ורוד עם פרטים מוזהבים וצמח הזהב הברזילאי.",
+      "image": "10-brincos-esfera-dourada-quartzo-rosa.jpg",
+      "alt": "Pink quartz earrings"
+    },
+    {
+      "title": "Natural Geode",
+      "description_en": "White bead necklace with a natural geode.",
+      "description_he": "שרשרת חרוזים לבנים עם גאודה טבעית.",
+      "image": "11-colar-micangas-brancas-geode-fundo-escuro.jpg",
+      "alt": "White bead necklace with geode"
+    },
+    {
+      "title": "Lapis Lazuli",
+      "description_en": "Handcrafted lapis lazuli stone necklace.",
+      "description_he": "שרשרת אבני לאפיס לזולי בעבודת יד.",
+      "image": "13-colar-cascalhos-lapislazuli.jpg",
+      "alt": "Lapis lazuli necklace"
+    },
+    {
+      "title": "Black Heart",
+      "description_en": "Black bead necklace with a heart-shaped agate pendant.",
+      "description_he": "שרשרת חרוזים שחורים עם תליון אגת בצורת לב.",
+      "image": "14-colar-contas-pretas-pingente-agata-coracao.jpg",
+      "alt": "Black bead necklace with heart agate"
+    },
+    {
+      "title": "Red Waves",
+      "description_en": "Wavy golden earrings with red and magenta stones and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילים גליים בגוון זהב עם אבנים אדומות ומג'נטה וצמח הזהב הברזילאי.",
+      "image": "15-brincos-ondulados-dourados-pedras-vermelha-magenta.jpg",
+      "alt": "Golden earrings with red magenta stones"
+    },
+    {
+      "title": "Tiger's Eye",
+      "description_en": "Tiger's eye stone earrings with golden framing and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילי אבן עין הנמר במסגרת מוזהבת ובשילוב צמח הזהב הברזילאי.",
+      "image": "16-brincos-olho-de-tigre-moldura-dourada.jpg",
+      "alt": "Tiger eye earrings"
+    },
+    {
+      "title": "Turquoise Spirals",
+      "description_en": "Woven turquoise and gold earrings featuring Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילים קלועים בגווני טורקיז וזהב עם צמח הזהב הברזילאי.",
+      "image": "17-brincos-volutas-tramadas-azul-turquesa-ouro.jpg",
+      "alt": "Turquoise and gold woven earrings"
+    },
+    {
+      "title": "Earth & Gold",
+      "description_en": "Wooden earrings with textured golden spheres and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילי עץ עם כדורים מוזהבים בעלי מרקם וצמח הזהב הברזילאי.",
+      "image": "18-brincos-madeira-esferas-douradas-texturizadas.jpg",
+      "alt": "Wood and gold textured earrings"
+    },
+    {
+      "title": "Golden Quartz",
+      "description_en": "Quartz earrings framed with golden wire and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילי קוורץ במסגרת חוט זהוב ובשילוב צמח הזהב הברזילאי.",
+      "image": "19-brincos-quartzo-moldura-fio-dourado.jpg",
+      "alt": "Quartz earrings with golden wire"
+    },
+    {
+      "title": "Golden Spiral",
+      "description_en": "Drop earrings with delicate golden spiral details and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילי טיפה עם עיטורי ספירלה מוזהבים וצמח הזהב הברזילאי.",
+      "image": "20-brincos-gota-miolo-fio-espiralado-dourado.jpg",
+      "alt": "Golden spiral drop earrings"
+    },
+    {
+      "title": "Natural Stone",
+      "description_en": "Natural stone bracelet with golden cord and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "צמיד אבן טבעית עם חוט זהוב וצמח הזהב הברזילאי.",
+      "image": "21-pulseira-esfera-pedra-natural-cordao-dourado.jpg",
+      "alt": "Natural stone bracelet"
+    },
+    {
+      "title": "Rose Elegance",
+      "description_en": "Pink quartz earrings in a golden oval frame with Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילי קוורץ ורוד במסגרת אובלית מוזהבת וצמח הזהב הברזילאי.",
+      "image": "22-brincos-quartzo-rosa-aro-dourado-amendoado.jpg",
+      "alt": "Pink quartz earrings with golden oval"
+    },
+    {
+      "title": "Golden Drops",
+      "description_en": "Handcrafted drop earrings with golden cord and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילי טיפה בעבודת יד עם חוט זהוב וצמח הזהב הברזילאי.",
+      "image": "23-brincos-gotas-cordao-dourado.jpg",
+      "alt": "Golden drop earrings"
+    },
+    {
+      "title": "Geometric Gold",
+      "description_en": "Geometric triangular earrings with woven golden details and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילים גאומטריים משולשים עם פרטים קלועים וצמח הזהב הברזילאי.",
+      "image": "24-brincos-triangulares-cordao-tramado-base-quadrada.jpg",
+      "alt": "Triangular woven earrings"
+    },
+    {
+      "title": "Woven Nature",
+      "description_en": "Handwoven disc earrings crafted with authentic Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילי דיסק קלועים בעבודת יד מצמח הזהב הברזילאי.",
+      "image": "25-brincos-discos-palha-tramada-base-quadrada.jpg",
+      "alt": "Woven straw disc earrings"
+    },
+    {
+      "title": "Golden Texture",
+      "description_en": "Woven sphere earrings with an elongated pendant, crafted with Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילים עם כדור קלוע ותליון מוארך, עשויים מצמח הזהב הברזילאי.",
+      "image": "26-brincos-esfera-tramada-pingente-alongado.jpg",
+      "alt": "Woven sphere earrings"
+    },
+    {
+      "title": "Wood & Gold",
+      "description_en": "Wood disc earrings with a golden sphere and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "עגילי דיסק עץ עם כדור מוזהב וצמח הזהב הברזילאי.",
+      "image": "27-brincos-discos-madeira-esfera-cordao.jpg",
+      "alt": "Wood disc earrings"
+    },
+    {
+      "title": "Golden Links",
+      "description_en": "Handcrafted necklace with spiral links, spheres and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "שרשרת בעבודת יד עם חוליות ספירלה, כדורים וצמח הזהב הברזילאי.",
+      "image": "28-colar-elos-espiralados-esferas-cordao-dourado.jpg",
+      "alt": "Golden spiral link necklace"
+    },
+    {
+      "title": "Green Harmony",
+      "description_en": "Woven disc choker with green fringes, crafted with Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "שרשרת צמודה לצוואר עם דיסקים קלועים וגדילים ירוקים, עשויה מצמח הזהב הברזילאי.",
+      "image": "29-colar-gargantilha-discos-tramados-franjas-verdes.jpg",
+      "alt": "Woven choker with green fringes"
+    },
+    {
+      "title": "Tree of Life",
+      "description_en": "Tree of Life pendant necklace with natural stones and Brazilian Golden Grass (Capim Dourado).",
+      "description_he": "שרשרת עם תליון עץ החיים ואבנים טבעיות בשילוב צמח הזהב הברזילאי.",
+      "image": "30-colar-pingente-arvore-da-vida-pedras-naturais.jpg",
+      "alt": "Tree of life necklace with natural stones"
+    }
+  ]
+}
