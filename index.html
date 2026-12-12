@@ -100,7 +100,7 @@ h1 {
 }
 .products {
   display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-columns:repeat(3,minmax(0,1fr));
   gap:22px;
   max-width:1100px;
   margin:auto;
@@ -173,7 +173,10 @@ footer {
   .tagline {font-size:11px;letter-spacing:3px;margin-top:11px;}
   .hero {min-height:370px;padding:60px 20px;}
   .section {padding:55px 4%;}
-  .products {gap:12px;}
+  .products {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
+  }
   .product {padding-bottom:16px;}
   .product-image {height:190px;padding:7px;}
   .product h3 {font-size:18px;margin:14px 6px 5px;}
