@@ -529,7 +529,9 @@ footer {
     .then(function (catalog) {
       grid.innerHTML = (catalog.products || []).map(function (product) {
         const isRawAmethyst = product.image === '01-brincos-ametista-bruta-prata.jpg';
-        const image = '<img class="product-image' + (isRawAmethyst ? ' raw-amethyst-image' : '') + '" src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.alt || product.title) + '">';
+        const rotation = Number(product.image_rotation) || 0;
+        const finalRotation = isRawAmethyst ? rotation - 90 : rotation;
+        const image = '<img class="product-image' + (isRawAmethyst ? ' raw-amethyst-image' : '') + '" style="transform:rotate(' + finalRotation + 'deg)" src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.alt || product.title) + '">';
         return '<article class="product">' +
           (isRawAmethyst ? '<div class="raw-amethyst-frame">' + image + '</div>' : image) +
           '<h3>' + escapeHtml(product.title) + '</h3>' +
@@ -556,14 +558,14 @@ footer {
     document.body.style.overflow = '';
   }
 
-  document.querySelectorAll('.product-image').forEach(function (photo) {
-    photo.addEventListener('click', function () {
-      enlarged.src = photo.src;
-      enlarged.alt = photo.alt || 'Enlarged jewelry photograph';
-      lightbox.classList.add('is-open');
-      document.body.style.overflow = 'hidden';
-      closeButton.focus();
-    });
+  document.getElementById('products-grid').addEventListener('click', function (event) {
+    const photo = event.target.closest('.product-image');
+    if (!photo) return;
+    enlarged.src = photo.src;
+    enlarged.alt = photo.alt || 'Enlarged jewelry photograph';
+    lightbox.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+    closeButton.focus();
   });
 
   closeButton.addEventListener('click', closeLightbox);
