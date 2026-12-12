@@ -2,8 +2,8 @@ backend:
   name: turbo-github
   turbo_site_id: 554ef214-51ff-43b6-8090-f3a093a00a9c
 
-media_folder: ""
-public_folder: ""
+media_folder: "images"
+public_folder: "/Teva-Brasil/images"
 
 collections:
   - name: "catalog"
