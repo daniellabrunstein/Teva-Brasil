@@ -25,16 +25,18 @@ body {
   font-family:'Assistant',sans-serif;
 }
 header {
+  width:100%;
   background:var(--sand);
-  padding:34px 7% 30px;
+  padding:30px 3% 26px;
   text-align:center;
-  border-bottom:4px solid var(--gold);
-  box-shadow:0 4px 18px rgba(23,23,19,.08);
+  border-top:7px solid var(--green);
+  border-bottom:5px solid var(--gold);
+  box-shadow:0 5px 22px rgba(23,23,19,.10);
 }
 .logo-image {
   display:block;
-  width:min(360px,78vw);
-  max-height:190px;
+  width:min(520px,90vw);
+  max-height:245px;
   object-fit:contain;
   margin:0 auto;
 }
@@ -168,8 +170,8 @@ footer {
   direction:ltr;
 }
 @media(max-width:600px) {
-  header {padding:26px 5% 24px;}
-  .logo-image {width:min(300px,80vw);max-height:155px;}
+  header {padding:24px 3% 22px;border-top-width:5px;}
+  .logo-image {width:92vw;max-height:190px;}
   .tagline {font-size:11px;letter-spacing:3px;margin-top:11px;}
   .hero {min-height:370px;padding:60px 20px;}
   .section {padding:55px 4%;}
