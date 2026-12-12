@@ -2,8 +2,8 @@ backend:
   name: turbo-github
   turbo_site_id: 554ef214-51ff-43b6-8090-f3a093a00a9c
 
-media_folder: "images"
-public_folder: "/Teva-Brasil/images"
+media_folder: ""
+public_folder: ""
 
 collections:
   - name: "catalog"
@@ -22,5 +22,5 @@ collections:
               - { label: "Product name", name: "title", widget: "string" }
               - { label: "English description", name: "description_en", widget: "text" }
               - { label: "Hebrew description", name: "description_he", widget: "text" }
-              - { label: "Image filename", name: "image", widget: "string" }
+              - { label: "Product photo", name: "image", widget: "image" }
               - { label: "Image description", name: "alt", widget: "string", required: false }
