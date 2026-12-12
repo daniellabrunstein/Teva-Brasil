@@ -114,6 +114,7 @@ h1 {
   box-shadow:0 5px 18px rgba(23,23,19,.045);
 }
 .product-image-frame {
+  position:relative;
   width:100%;
   height:310px;
   display:flex;
@@ -121,6 +122,30 @@ h1 {
   justify-content:center;
   overflow:hidden;
   background:var(--sand);
+}
+.sold-out-stamp {
+  position:absolute;
+  z-index:2;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%) rotate(-14deg);
+  padding:9px 18px;
+  border:3px solid #8b2525;
+  background:rgba(248,245,237,.9);
+  color:#8b2525;
+  font-size:clamp(18px,2.4vw,27px);
+  font-weight:700;
+  letter-spacing:1px;
+  white-space:nowrap;
+  box-shadow:0 2px 8px rgba(0,0,0,.18);
+  pointer-events:none;
+}
+.product-price {
+  margin:10px 8px 0;
+  color:var(--green);
+  font-size:19px;
+  font-weight:700;
+  direction:ltr;
 }
 .product-image {
   width:310px;
@@ -232,6 +257,8 @@ footer {
   .product {padding-bottom:16px;}
   .product-image-frame {height:190px;}
   .product-image {width:190px;height:190px;padding:7px;}
+  .sold-out-stamp {font-size:16px;padding:7px 10px;border-width:2px;}
+  .product-price {font-size:17px;}
   .product h3 {font-size:18px;margin:14px 6px 5px;}
   .product p {font-size:14px;margin:0 7px 6px;}
 }
@@ -312,12 +339,24 @@ footer {
       return response.json();
     })
     .then(function (catalog) {
-      grid.innerHTML = (catalog.products || []).map(function (product) {
+      const seenProducts = new Set();
+      const products = (catalog.products || []).filter(function (product) {
+        const key = String(product.image || '') + '|' + String(product.title || '');
+        if (seenProducts.has(key)) return false;
+        seenProducts.add(key);
+        return true;
+      });
+      grid.innerHTML = products.map(function (product) {
         const rotation = Number(product.image_rotation) || 0;
-        const image = '<div class="product-image-frame"><img class="product-image" style="transform:rotate(' + rotation + 'deg)" src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.alt || product.title) + '"></div>';
+        const stamp = product.sold_out ? '<span class="sold-out-stamp" lang="he" dir="rtl">אזל מהמלאי</span>' : '';
+        const image = '<div class="product-image-frame"><img class="product-image" style="transform:rotate(' + rotation + 'deg)" src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.alt || product.title) + '">' + stamp + '</div>';
+        const price = product.price !== undefined && product.price !== null && product.price !== '' && Number.isFinite(Number(product.price))
+          ? '<div class="product-price">₪' + escapeHtml(Number(product.price).toLocaleString('he-IL')) + '</div>'
+          : '';
         return '<article class="product">' +
           image +
           '<h3>' + escapeHtml(product.title) + '</h3>' +
+          price +
           (product.description_en ? '<p>' + escapeHtml(product.description_en) + '</p>' : '') +
           (product.description_he ? '<p dir="rtl">' + escapeHtml(product.description_he) + '</p>' : '') +
           '</article>';
