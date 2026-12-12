@@ -555,6 +555,7 @@ footer {
   function closeLightbox() {
     lightbox.classList.remove('is-open');
     enlarged.src = '';
+    enlarged.style.transform = '';
     document.body.style.overflow = '';
   }
 
@@ -563,6 +564,7 @@ footer {
     if (!photo) return;
     enlarged.src = photo.src;
     enlarged.alt = photo.alt || 'Enlarged jewelry photograph';
+    enlarged.style.transform = window.getComputedStyle(photo).transform;
     lightbox.classList.add('is-open');
     document.body.style.overflow = 'hidden';
     closeButton.focus();
