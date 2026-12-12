@@ -24,4 +24,6 @@ collections:
               - { label: "Hebrew description", name: "description_he", widget: "text" }
               - { label: "Product photo", name: "image", widget: "image" }
               - { label: "Rotate photo", name: "image_rotation", widget: "rotation", default: 0, required: false }
+              - { label: "Price (₪)", name: "price", widget: "number", value_type: "int", min: 0, required: false }
+              - { label: "אזל מהמלאי", name: "sold_out", widget: "boolean", default: false, required: false }
               - { label: "Image description", name: "alt", widget: "string", required: false }
